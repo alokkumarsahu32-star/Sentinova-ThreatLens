@@ -1,0 +1,48 @@
+
+# Environment secrets
+.env
+.env.*
+
+# Python virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Test cache
+.pytest_cache/
+
+# Node.js dependencies
+node_modules/
+
+# Next.js build
+.next/
+out/
+
+# Build outputs
+dist/
+build/
+
+# Environment files
+!.env.example
+
+# Logs
+*.log
+
+# IDE
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Private credentials
+PASS.TXT
+
+# Local Git history backup
+frontend-backup.bundle
+
+# Backup files
+*.bak
